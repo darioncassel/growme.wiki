@@ -1,1 +1,3 @@
-Welcome to the growme wiki!
+Welcome to the GrowMe! wiki!
+
+Visit the ADD page.
