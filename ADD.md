@@ -1,0 +1,29 @@
+## Objective 
+
+GrowMe! is an app that gives people a way to optimize the watering and fertilizing of their plants.
+
+## Audience 
+
+People who want a science-based schedule for their plant care, so they don't have to worry whether their plants are being tended to well enough. Expected demographic: busy adults who like having plants but don't always have enough time to make sure the plants get the exact care they need. Users will use the app on a daily basis; they will be notified to check the app whenever plant care notifications/reminders occur.
+
+## Experience
+On first use, users will be presented with an empty list and a button that says "Add a plant!". Upon clicking this, users will be taken through a series of choices describing their plant. They will be informed that the choices will be used to optimize the watering of their plant. After completing the choices, users will be asked to select a name for the plant, and will be provided with an overview of the watering schedule. They will be asked to allow notifications for watering reminders. That will be the end of the first use. The next use will be when users check the first notification and are directed to the app. There, they will see imagery that indicates that one of the plants on the list needs attention. Upon selecting it, they will be presented with watering guidelines/ and helpful tips. From there they can return to the main list or simply close the app. The user should feel like the app is helpful, providing good bite-size reminders and helping them have the kind of plants they've always wanted, but have been too busy to cultivate.
+
+## Technical
+### External Services
+-The app must connect to a weather API to get local weather data such as humidity, temperature, rain forecast, etc.
+-In the future, syncing of plant list with Parse.
+
+### Screens
+The app starts at a list of plants. If the user is adding a new plant entry, then they are presented with sequential options (single screen? multiple?..at least 2). If a user is editing a plant entry they are presented with one screen (same as end options screen). Thus, at least three screens total.
+
+### View/View Controllers/Classes
+
+### Data Models
+
+## MVP Milestones
+### Week 1
+### Week 2
+### Week 3
+### Week 4
+
