@@ -42,16 +42,16 @@ The app starts at a list of plants. If the user is adding a new plant entry, the
 - [ ] Create mini schedule (calendar required?) : 2
 
 ### Week 3
-- Add reminders system : 1
-- Add notifications : <1
-- Improve UI : 7
+- [ ] Add reminders system : 1
+- [ ] Add notifications : <1
+- [ ] Improve UI : 7
 
 ### Week 4
-- Add sidebar/area for fertilizing option : 1
-- Add in-app purchases : 1
-- Clean up app : <1
-- Test : 3
-- Ship to app store : 1
+- [ ] Add sidebar/area for fertilizing option : 1
+- [ ] Add in-app purchases : 1
+- [ ] Clean up app : <1
+- [ ] Test : 3
+- [ ] Ship to app store : 1
 
 
 
