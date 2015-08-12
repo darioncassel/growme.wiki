@@ -28,18 +28,18 @@ The app starts at a list of plants. If the user is adding a new plant entry, the
 
 ## MVP Milestones
 ### Week 1
-* Set up xcode project : <1
-* Set up storyboard : <1
-* Plants list : 2
-  * Write tableview 
-  * Be able to add items to tableview
-  * Have items store in Realm
+- [x] Set up xcode project : <1
+- [x] Set up storyboard : <1
+- [x] Plants list : 2
+  - [x] Write tableview 
+  - [x] Be able to add items to tableview
+  - [x] Have items store in Realm
 
 ### Week 2
-- Create choices dialog (+ screens?) : 1
-- Create plant edit screen : 1
-- Create plant scheduling equation : <1
-- Create mini schedule (calendar required?) : 2
+- [ ] Create choices dialog (+ screens?) : 1
+- [ ] Create plant edit screen : 1
+- [ ] Create plant scheduling equation : <1
+- [ ] Create mini schedule (calendar required?) : 2
 
 ### Week 3
 - Add reminders system : 1
