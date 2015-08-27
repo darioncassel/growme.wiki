@@ -38,7 +38,7 @@ The app starts at a list of plants. If the user is adding a new plant entry, the
 ### Week 2
 - [x] Create choices dialog (+ screens?) : 1
 - [x] Create plant edit screen : 1
-- [ ] Create plant scheduling equation : <1
+- [x] Create plant scheduling equation : <1
 - [ ] Create mini schedule (calendar required?) : 2
 
 ### Week 3
