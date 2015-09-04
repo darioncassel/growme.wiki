@@ -50,6 +50,7 @@ The app starts at a list of plants. If the user is adding a new plant entry, the
 - [ ] Clean up app : <1
 - [ ] Test : 3
 - [ ] Ship to app store : 1
+
 Optional
 - [ ] Add sidebar/area for fertilizing option : 1
 - [ ] Add in-app purchases : 1
