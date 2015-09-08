@@ -1,5 +1,5 @@
 ## Objective 
-GrowMe! is an app that gives people a way to optimize the watering and fertilizing of their plants.
+GrowMe is an app that gives people a way to optimize the watering and fertilizing of their plants.
 
 ## Audience 
 People who want a science-based schedule for their plant care, so they don't have to worry whether their plants are being tended to well enough. Expected demographic: busy adults who like having plants but don't always have enough time to make sure the plants get the exact care they need. Users will use the app on a daily basis; they will be notified to check the app whenever plant care notifications/reminders occur.
