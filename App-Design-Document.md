@@ -44,11 +44,11 @@ The app starts at a list of plants. If the user is adding a new plant entry, the
 ### Week 3
 - [x] Add reminders system : 1
 - [x] Add notifications : <1
-- [ ] Improve UI : 7
+- [x] Improve UI : 7
 
 ### Week 4
-- [ ] Clean up app : <1
-- [ ] Test : 3
+- [x] Clean up app : <1
+- [x] Test : 3
 - [ ] Ship to app store : 1
 
 --Optional--
